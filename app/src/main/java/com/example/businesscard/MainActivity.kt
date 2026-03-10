@@ -68,7 +68,7 @@ fun BusinessCard() {
             Spacer(modifier = Modifier.height(16.dp))
 
             Text(
-                text = "Venu S",
+                text = "Surya B S",
                 fontSize = 32.sp,
                 fontWeight = FontWeight.Light
             )
@@ -82,9 +82,9 @@ fun BusinessCard() {
         }
 
         Column(modifier = Modifier.padding(bottom = 32.dp)) {
-            ContactRow(Icons.Default.Call, "+91 9916910155")
+            ContactRow(Icons.Default.Call, "+91 8105571030")
             ContactRow(Icons.Default.LocationOn, "Doddaballapur")
-            ContactRow(Icons.Default.Email, "venu@android.com")
+            ContactRow(Icons.Default.Email, "surya@android.com")
         }
     }
 }
